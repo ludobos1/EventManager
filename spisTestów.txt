@@ -1,0 +1,20 @@
+testy:
+1. test generowania tokenu - poprawnie zwraca token
+2. test operacji get all users dla admina - zwraca komunikat ok
+3. test operacji get all users dla usera - zwraca komunikat forbidden
+4. próba accessu do endpointa bez tokenu autoryzacyjnego - zwraca komunikat forbidden
+5. próba pobrania własnych danych przez usera - zwraca komunikat ok
+6. próba usunięcia usera jako user - zwraca forbidden
+7. test login - zwraca ok
+8. test login z błędnym hasłem - zwraca unauthorized
+9. test login z błędnym loginem - zwraca unauthorized
+10. test register - zwraca ok
+11. test register z zajętym loginem - zwraca conflict
+12. test delete user dla admina - zwraca ok
+13. test zmiany exp date tokena - zwraca unauthorized
+14. test zmiany algorytmu tokena - zwraca unauthorized
+15. test error serwera - zwraca serverError
+16. test zapisania usera na event - zwraca isCreated
+17. test zapisania usera nie z jego konta - zwraca forbidden
+18. test pobrania paginowanej listy eventów - zwraca listę odpowiedniej wielkości z komunikatem ok
+19. test filtrowania przez typ eventu - zwraca listę odpowiedniej wielkości z komuniaktem ok
